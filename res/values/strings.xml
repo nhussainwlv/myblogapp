@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My Blog App by @ID 2365963</string>
+    <string name="hello_world">Hello world!</string>
+    <string name="action_settings">Settings</string>
+    
+    <!-- Menu items -->
+    <string name="action_search">Search</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_sort">Sort</string>
+    <string name="action_export">Export</string>
+    <string name="action_import">Import</string>
+    <string name="action_save">Save</string>
+    <string name="action_share">Share</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    
+    <!-- Activity titles -->
+    <string name="title_create_message">Create Message</string>
+    <string name="title_edit_message">Edit Message</string>
+    <string name="title_view_message">View Message</string>
+    <string name="title_search_messages">Search Messages</string>
+    
+    <!-- Button texts -->
+    <string name="button_save">Save</string>
+    <string name="button_cancel">Cancel</string>
+    <string name="button_delete">Delete</string>
+    <string name="button_edit">Edit</string>
+    <string name="button_share">Share</string>
+    <string name="button_upload">Upload</string>
+    <string name="button_search">Search</string>
+    <string name="button_clear">Clear</string>
+    <string name="button_select_all">Select All</string>
+    <string name="button_gallery">Gallery</string>
+    <string name="button_camera">Camera</string>
+    <string name="button_remove_image">Remove Image</string>
+    
+    <!-- Hints and placeholders -->
+    <string name="hint_title">Message Title</string>
+    <string name="hint_content">Message Content</string>
+    <string name="hint_tags">Tags (optional)</string>
+    <string name="hint_search">Search messages...</string>
+    <string name="placeholder_empty_title">Untitled Message</string>
+    
+    <!-- Helper texts -->
+    <string name="helper_title">Enter a catchy title for your message</string>
+    <string name="helper_content">Write your message content here</string>
+    <string name="helper_tags">Add tags separated by commas (e.g., travel, photography, blog)</string>
+    <string name="helper_search">Search in titles, content, and tags</string>
+    
+    <!-- Error messages -->
+    <string name="error_title_required">Title is required</string>
+    <string name="error_content_required">Content is required</string>
+    <string name="error_save_failed">Failed to save message</string>
+    <string name="error_delete_failed">Failed to delete message</string>
+    <string name="error_load_failed">Failed to load messages</string>
+    <string name="error_image_load_failed">Failed to load image</string>
+    <string name="error_permission_denied">Permission denied</string>
+    <string name="error_camera_not_available">Camera not available</string>
+    <string name="error_gallery_not_available">Gallery not available</string>
+    
+    <!-- Success messages -->
+    <string name="success_message_saved">Message saved successfully</string>
+    <string name="success_message_deleted">Message deleted successfully</string>
+    <string name="success_messages_deleted">Messages deleted successfully</string>
+    <string name="success_message_shared">Message shared successfully</string>
+    <string name="success_message_uploaded">Message uploaded successfully</string>
+    
+    <!-- Confirmation messages -->
+    <string name="confirm_delete_message">Are you sure you want to delete this message?</string>
+    <string name="confirm_delete_messages">Are you sure you want to delete %d messages?</string>
+    <string name="confirm_discard_changes">Discard changes?</string>
+    <string name="confirm_remove_image">Remove attached image?</string>
+    
+    <!-- Empty states -->
+    <string name="empty_no_messages">No messages yet</string>
+    <string name="empty_no_messages_subtitle">Tap the + button to create your first message</string>
+    <string name="empty_no_search_results">No results found</string>
+    <string name="empty_search_subtitle">Try different search terms</string>
+    <string name="empty_search_initial">Search your messages</string>
+    <string name="empty_search_initial_subtitle">Enter keywords to find specific messages</string>
+    
+    <!-- Selection -->
+    <string name="selection_count_single">%d selected</string>
+    <string name="selection_count_multiple">%d selected</string>
+    
+    <!-- Search -->
+    <string name="search_results_count">%d results found</string>
+    <string name="search_time">(%.2fs)</string>
+    <string name="search_match_in">Found in: %s</string>
+    
+    <!-- Share -->
+    <string name="share_subject">Shared from My Blog App</string>
+    <string name="share_text_format">%s\n\n%s</string>
+    <string name="share_chooser_title">Share message via...</string>
+    
+    <!-- Upload -->
+    <string name="upload_platform_facebook">Facebook</string>
+    <string name="upload_platform_instagram">Instagram</string>
+    <string name="upload_platform_twitter">Twitter</string>
+    <string name="upload_platform_linkedin">LinkedIn</string>
+    <string name="upload_choose_platform">Choose platform</string>
+    
+    <!-- Timestamps -->
+    <string name="timestamp_created">Created: %s</string>
+    <string name="timestamp_modified">Modified: %s</string>
+    <string name="timestamp_today">Today</string>
+    <string name="timestamp_yesterday">Yesterday</string>
+    
+    <!-- Content descriptions -->
+    <string name="desc_add_message">Add new message</string>
+    <string name="desc_message_image">Message image</string>
+    <string name="desc_search_icon">Search icon</string>
+    <string name="desc_no_messages">No messages</string>
+    <string name="desc_no_search_results">No search results</string>
+    <string name="desc_has_image">Has image</string>
+    <string name="desc_quick_view">Quick view</string>
+    <string name="desc_menu">Menu</string>
+    
+    <!-- Permissions -->
+    <string name="permission_camera_rationale">Camera permission is needed to take photos</string>
+    <string name="permission_storage_rationale">Storage permission is needed to access photos</string>
+    <string name="permission_denied_message">Permission denied. Please enable it in settings.</string>
+</resources>
